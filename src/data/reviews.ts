@@ -18,5 +18,5 @@ export const TOP_REVIEWS: SiteReview[] = [
   { id: '7', name: '𝖜𝖚𝖘𝖍𝖛𝖞𝖉𝖘', review: 'Good macro' },
   { id: '8', name: 'Freaky Juice', review: 'Macro so good I might name my first child Soul ✌🏼' },
   { id: '9', name: '😎Cool Oreo😎', review: 'Boi macro so tuff' },
-  { id: '10', name: 'Cathan', review: 'Love the macro. Grinds for me while I am at school or sleeping at night wishing I don\'t get flagged 😻' }
+  { id: '10', name: 'Soldier', review: 'Macro works quite well Buuut it does take quite a bit of grinding to get started, lots of trial and error but the interface is amazing and super simple! Theres a lot of customization to edit down to the millisecond for rejoins, skills, boosts, strafes, anything. 10/10!' }
 ];
