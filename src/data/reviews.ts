@@ -18,5 +18,5 @@ export const TOP_REVIEWS: SiteReview[] = [
   { id: '7', name: 'Freaky Juice', review: 'Amazing Macro sadly soul won’t take my bobux' },
   { id: '8', name: 'Freaky Juice', review: 'Macro so good I might name my first child Soul ✌🏼' },
   { id: '9', name: '😎Cool Oreo😎', review: 'Boi macro so tuff' },
-  { id: '10', name: 'Soldier', review: 'Macro works quite well Buuut it does take quite a bit of grinding to get started, lots of trial and error but the interface is amazing and super simple! Theres a lot of customization to edit down to the millisecond for rejoins, skills, boosts, strafes, anything. 10/10!' }
+  { id: '10', name: '.', review: 'macro was crazy good and helped me with progression\n\n10/10\n\nRest in peace Ymir' }
 ];
