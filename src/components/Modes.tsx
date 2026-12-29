@@ -128,7 +128,7 @@ export function Modes() {
               Pick your rod
             </h2>
             <p className="mt-3 text-slate-400">
-              Every Mode, and other things are listed below. Don\u2019t fry me.
+              Every Mode, and other things are listed below. Don't fry me.
             </p>
           </div>
         </Reveal>
