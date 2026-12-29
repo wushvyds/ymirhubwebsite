@@ -23,7 +23,7 @@ export function Footer({ theme }: FooterProps) {
               </span>
             </a>
             <p className="mt-3 text-sm leading-relaxed text-slate-500 max-w-xs">
-              An external automation tool for Attack on Titan Revolution.
+              An external fishing macro for Fisch on Roblox.
             </p>
             <div className="mt-4 inline-flex items-center gap-2 text-xs text-slate-600">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-500/70" />
@@ -89,7 +89,7 @@ export function Footer({ theme }: FooterProps) {
             © {new Date().getFullYear()} Ymir Hub. All rights reserved.
           </p>
           <p className="text-xs text-slate-600">
-            Made for the AOTR community.
+            Made for the Fisch community.
           </p>
         </div>
       </div>
