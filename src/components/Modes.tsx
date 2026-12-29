@@ -122,14 +122,13 @@ export function Modes() {
           <div className="text-center">
             <span className="inline-flex items-center gap-2 rounded-full border border-ink-600/70 bg-ink-800/60 px-4 py-1.5 text-xs font-medium text-slate-400">
               <Fish className="w-3.5 h-3.5" />
-              Fisch mode
+              Everything In Macro
             </span>
             <h2 className="mt-4 font-display text-3xl sm:text-4xl font-bold text-white">
               Pick your rod
             </h2>
             <p className="mt-3 text-slate-400">
-              Choose the rod type that matches what you are holding. Dreambreaker,
-              Requiem and Darkheart are also listed, but untested.
+              Every Mode, and other things are listed below. Don\u2019t fry me.
             </p>
           </div>
         </Reveal>
