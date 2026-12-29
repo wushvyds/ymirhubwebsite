@@ -25,19 +25,19 @@ export const FAQS: FaqItem[] = [
     a: [
       'Choose Normal for most rods. Pinion\u2019s Aria, Halibut Harpoon and Blackfairy have their own rod types.',
       'Dreambreaker, Requiem and Darkheart are marked Untested. Halibut Harpoon has only been lightly tested, so please report bugs in the Discord.',
-      'For any other rod, make a custom rod. A Lullaby rod type is coming soon.',
+      'For any other rod, make a custom rod. A Lullaby rod is coming soon. Lullaby is hell to grind through btw.',
     ],
     paths: ['Settings \u2192 Macros \u2192 Rod type'],
   },
   {
-    q: 'My reel bar isn\u2019t being detected',
+    q: 'My reel bar isn\u2019t being detected ',
     a: ['The reel region is found automatically. If that fails on your screen, set it yourself.'],
     paths: ['Settings \u2192 Macros \u2192 Reel region'],
     bullets: [
       'Press Auto detect, then start a reel within 20 seconds.',
       'Or press Select region and drag a box around the reel bar. Reset clears it.',
       'Check that Rod type matches the rod you are holding, and that Custom rods is Off for built-in rods.',
-      'Blackfairy needs Pictures detection for its reel.',
+      'Blackfairy needs Pictures detection for its reel. I love Oppressor more than Black fairy btw.',
     ],
   },
   {
@@ -72,13 +72,13 @@ export const FAQS: FaqItem[] = [
   },
   {
     q: 'My fish aren\u2019t being shaken',
-    a: ['Check that Shake mode is set to Navigation and that you pressed \\ once in Roblox. With Shake mode Off, you shake yourself.'],
+    a: ['Check that Shake mode is set to Navigation and that you pressed \\ once in Roblox. With Shake mode Off, you shake yourself. Also who in the big 2026 doesn\u2019t have a rod with 100 lure?'],
     bullets: ['You can change the time between presses with Shake every (ms) in Advanced settings.'],
   },
   {
     q: 'Where are my catches saved?',
     a: [
-      'Every catch is saved with its details to fisch_catches.json. On Windows, Ymir reads the catch message and builds a session report from it.',
+      'Every catch is saved with its details to fisch_catches.json. On Windows, Ymir reads the catch message and builds a session report from it. But normally it\u2019s in your inventory DUh.',
       'Reset clears the file, including relic counts.',
     ],
     paths: ['Documents/ymir/fisch/fisch_catches.json'],
@@ -104,8 +104,8 @@ export const FAQS: FaqItem[] = [
   {
     q: 'Will I get banned for using it?',
     a: [
-      'It is possible. Many games don\u2019t allow macros, and using an external tool doesn\u2019t guarantee you are safe.',
-      'Check the current Roblox and Fisch rules first. You use Ymir at your own risk.',
+      'No. Fisch 100% allows macro. I hope they don\u2019t ban it NGL.',
+      'Enjoy the Macro noobs.',
     ],
   },
 ];
