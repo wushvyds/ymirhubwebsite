@@ -4,93 +4,108 @@ interface FaqItem {
   paths?: string[];
   bullets?: string[];
   steps?: string[];
+  stepsTitle?: string;
 }
 
 export const FAQS: FaqItem[] = [
   {
-    q: 'The macro is getting flagged as a virus',
-    a: [
-      'This may be a false positive. Since the macro is made with a Python script, it may sometimes be incorrectly flagged as a virus.',
-      'The macro simply looks for UI elements and buttons on your screen to determine which part of the process it is at, allowing it to use your keyboard and mouse inputs.',
-      'This type of visual recognition and automation can sometimes appear suspicious to antivirus software, as similar techniques are also used by malicious programs.',
+    q: 'How do I set up the Fisch macro?',
+    a: ['Ymir comes with a built-in macro called Fisch Auto.'],
+    stepsTitle: 'Before you press start',
+    steps: [
+      'Put your rod in slot 1.',
+      'Run Roblox in fullscreen.',
+      'Press \\ once in Roblox to turn on UI navigation (needed for Navigation shaking).',
+      'Select Fisch Auto in Ymir and choose your rod type.',
+      'Press F8 to start or stop. F6 pauses and resumes.',
     ],
   },
   {
-    q: 'Is the macro safe?',
+    q: 'Which rods are supported?',
     a: [
-      'Ymir Hub is designed as an external automation tool, not a game exploit. Due to technical issues, I am currently unable to showcase the source code, but I plan to make a GitHub repository available as soon as possible.',
+      'Choose Normal for most rods. Pinion\u2019s Aria, Halibut Harpoon and Blackfairy have their own rod types.',
+      'Dreambreaker, Requiem and Darkheart are marked Untested. Halibut Harpoon has only been lightly tested, so please report bugs in the Discord.',
+      'For any other rod, make a custom rod. A Lullaby rod type is coming soon.',
+    ],
+    paths: ['Settings \u2192 Macros \u2192 Rod type'],
+  },
+  {
+    q: 'My reel bar isn\u2019t being detected',
+    a: ['The reel region is found automatically. If that fails on your screen, set it yourself.'],
+    paths: ['Settings \u2192 Macros \u2192 Reel region'],
+    bullets: [
+      'Press Auto detect, then start a reel within 20 seconds.',
+      'Or press Select region and drag a box around the reel bar. Reset clears it.',
+      'Check that Rod type matches the rod you are holding, and that Custom rods is Off for built-in rods.',
+      'Blackfairy needs Pictures detection for its reel.',
+    ],
+  },
+  {
+    q: 'How do I check what the macro sees?',
+    a: [
+      'Turn on Test overlay. Running the macro then only watches the reel and shows the overlay and simulation. Nothing is clicked or pressed.',
+      'Turn Test overlay off again when you want to fish.',
+    ],
+    paths: ['Settings \u2192 Macros \u2192 Debug \u2192 Test overlay'],
+  },
+  {
+    q: 'How do I add a custom rod?',
+    a: ['You can teach Ymir a rod by picking colours from a screenshot, or by using pictures of the bar and fish.'],
+    paths: ['Settings \u2192 Macros \u2192 Advanced settings \u2192 Custom rods \u2192 New rod'],
+    stepsTitle: 'Using Pick colours',
+    steps: [
+      'Take a screenshot while reeling (Print Screen or Win+Shift+S).',
+      'Paste it with Ctrl+V, or open the file.',
+      'Click up to 4 colours on the bar.',
+      'Click up to 2 colours on the fish marker.',
+      'Press Test detection, name the rod and save it.',
+    ],
+    bullets: ['Set Custom rods back to Off when you use a built-in rod type.'],
+  },
+  {
+    q: 'How does the Blackfairy sword minigame work?',
+    a: ['With the Blackfairy rod type, Ymir presses your special move key when the sword reaches the middle hole. The key is F by default.'],
+    bullets: [
+      'Turn it on or off with Enable sword minigame.',
+      'Change the key with Special move Keybind.',
+    ],
+  },
+  {
+    q: 'My fish aren\u2019t being shaken',
+    a: ['Check that Shake mode is set to Navigation and that you pressed \\ once in Roblox. With Shake mode Off, you shake yourself.'],
+    bullets: ['You can change the time between presses with Shake every (ms) in Advanced settings.'],
+  },
+  {
+    q: 'Where are my catches saved?',
+    a: [
+      'Every catch is saved with its details to fisch_catches.json. On Windows, Ymir reads the catch message and builds a session report from it.',
+      'Reset clears the file, including relic counts.',
+    ],
+    paths: ['Documents/ymir/fisch/fisch_catches.json'],
+  },
+  {
+    q: 'How do I get reports on Discord?',
+    a: ['Use a webhook for messages and graphs, or a bot if you also want to control the macro from Discord.'],
+    paths: ['Settings \u2192 Discord'],
+    bullets: [
+      'Turn on Stat graph, pick how often, and choose Clock or Interval.',
+      'With a bot, you can set a separate Graph channel ID.',
+      'The fish tracker counts up to 3 mutations, fish or both.',
+      'Never share your webhook URL or bot token.',
+    ],
+  },
+  {
+    q: 'The macro is getting flagged as a virus',
+    a: [
+      'Antivirus programs often flag apps built from Python that read the screen and send keyboard and mouse input, so this may be a false positive.',
+      'Only download Ymir from the official links on this site or the official GitHub releases.',
     ],
   },
   {
     q: 'Will I get banned for using it?',
     a: [
-      "According to the developers, macros are not bannable unless they are used for leaderboard purposes. However, always follow the game's current rules and use the macro responsibly. Rules and enforcement policies may change. Also it is recommended to not use the macro at all times since 2 players got flagged for using it. If you get flagged its easily appealable",
-    ],
-  },
-  {
-    q: 'Is this considered a hack/script?',
-    a: [
-      'No. Ymir Hub is an external tool that uses the same keyboard and mouse inputs you would normally use.',
-      'It does not inject scripts into the game or modify the game to achieve anything.',
-    ],
-  },
-  {
-    q: 'Which build/skill layout should I use?',
-    a: [
-      'All recommended builds and skill layouts are provided inside the macro. Simply navigate to:',
-    ],
-    paths: ['Settings → Configs → Guides'],
-    bullets: [
-      'There, you will find the recommended or required build for your selected configuration.',
-    ],
-  },
-  {
-    q: "My mission isn't starting / Retry doesn't work / Raid chests are not being opened",
-    a: [
-      "Your images may not be getting detected correctly. Everyone's screen is different, so images can be detected differently too.",
-    ],
-    paths: ['Settings → Configs → Fix-Image-Detection'],
-    bullets: [
-      'Change the images for:',
-    ],
-    steps: [
-      'Retry button',
-      'Finish button',
-      'Mission Start',
-      'Raid Start',
-    ],
-  },
-  {
-    q: "I keep dying / Missions aren't working / I don't get enough awakening bar",
-    a: [
-      'You may be using the wrong build or may need better perks and memories.',
-      'Another possible issue is that your movement speed differs from the one used when creating the macro.',
-      'In this case, you may need to adjust the timings and settings of your configuration.',
-    ],
-    paths: ['Settings → Configs → Edit-Configs → Movements'],
-    bullets: [
-      'Change the dash time to one of the following: 8 seconds, 10 seconds, or 14 seconds. Experiment with these values to find what works best for your setup.',
-      'You may also need to adjust other timings to better match your movement speed. After changing movement settings, you might need to tweak other configuration settings, such as Universal.',
-    ],
-  },
-  {
-    q: "My Ability 4 isn't being used / Abilities aren't being used",
-    a: [
-      'Abilities generally fail to activate when the timings are incorrect.',
-      'Navigate to the Edit Config settings and adjust the spam time for the affected ability or the ability immediately before it.',
-      'Try increasing or decreasing the spam time until the abilities are activated consistently.',
-      'Ability 4 in Universal is commonly reported to have this issue. You may need to adjust the Lookdown settings in Universal as well.',
-    ],
-  },
-  {
-    q: "My failsafe doesn't work properly",
-    a: [
-      'The default aim location of the failsafe may not be optimal for your screen. It is recommended to manually select an appropriate location.',
-    ],
-    paths: ['Settings → Configs → Failsafe'],
-    bullets: [
-      'The recommended location is near the XP bar area.',
-      'You can also try disabling the Look Down feature if it does not work correctly for you.',
+      'It is possible. Many games don\u2019t allow macros, and using an external tool doesn\u2019t guarantee you are safe.',
+      'Check the current Roblox and Fisch rules first. You use Ymir at your own risk.',
     ],
   },
 ];
