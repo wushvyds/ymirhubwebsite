@@ -22,7 +22,7 @@ export function Hero() {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-60" />
               <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-400" />
             </span>
-            External macro for Attack on Titan Revolution
+            External macro for Fisch
           </span>
         </Reveal>
 
@@ -34,15 +34,15 @@ export function Hero() {
             </span>
           </h1>
           <p className="mt-4 font-display text-xl sm:text-2xl font-medium text-slate-300">
-            Automate your AOTR experience.
+            Greatest Fisch Macro That Ever Lived
           </p>
         </Reveal>
 
         <Reveal delay={200}>
           <p className="mt-6 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed text-slate-400">
-            A powerful external macro designed for Attack on Titan Revolution.
-            Ymir Hub automates repetitive tasks using visual recognition and
-            standard keyboard and mouse inputs.
+            A powerful external macro designed for Fisch on Roblox. 
+            Ymir Hub casts, shakes and reels using visual recognition and standard keyboard 
+            and mouse inputs.
           </p>
         </Reveal>
 
