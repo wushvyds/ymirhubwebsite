@@ -3,6 +3,7 @@ import { Hero } from '@/components/Hero';
 import { NotExploit } from '@/components/NotExploit';
 import { HowItWorks } from '@/components/HowItWorks';
 import { Modes } from '@/components/Modes';
+import { WhatsNew } from '@/components/WhatsNew';
 import { Community } from '@/components/Community';
 import { Faq } from '@/components/Faq';
 import { Footer } from '@/components/Footer';
@@ -36,6 +37,7 @@ function HomePage() {
         <NotExploit />
         <HowItWorks />
         <Modes />
+        <WhatsNew />
         <Community />
         <Faq />
       </main>
