@@ -4,7 +4,7 @@ import { useInView } from '@/lib/useInView';
 
 const STATS = [
   { icon: Zap, label: 'Setup time', value: 'Under 2 min' },
-  { icon: Eye, label: 'Detection', value: 'Visual recognition' },
+  { icon: Eye, label: 'Detection', value: 'Reads your screen' },
   { icon: Shield, label: 'Game files', value: 'Never touched' },
   { icon: Heart, label: 'Support', value: 'Patreon + Discord' },
 ];
@@ -15,18 +15,18 @@ export function HowItWorks() {
   const steps = [
     {
       n: '01',
-      title: 'Reads the screen',
-      body: 'Ymir Hub watches the contents of your monitor to detect specific UI elements and buttons in the game.',
+      title: 'Casts and shakes',
+      body: 'Ymir Hub casts your rod, then handles the shake prompts while it waits for a bite.',
     },
     {
       n: '02',
-      title: 'Knows the stage',
-      body: 'Based on what it sees, it determines exactly which stage of the process it is currently at.',
+      title: 'Reads the reel',
+      body: 'It watches your screen to find the reel bar and the fish, then holds or releases the mouse to keep them together.',
     },
     {
       n: '03',
-      title: 'Acts like you would',
-      body: 'It then uses ordinary keyboard and mouse inputs — the same ones you would press yourself.',
+      title: 'Logs the catch',
+      body: 'On Windows, it reads the catch message, saves the fish, weight and rarity, and can post it to Discord.',
     },
   ];
 
@@ -38,8 +38,8 @@ export function HowItWorks() {
             How it works
           </h2>
           <p className="mt-3 text-slate-400 max-w-2xl leading-relaxed">
-            No injection, no scripts, no memory editing. Ymir Hub simply looks
-            and presses — nothing more.
+            No injection and no memory editing. Ymir Hub looks at your screen and
+            uses your keyboard and mouse.
           </p>
         </Reveal>
 
