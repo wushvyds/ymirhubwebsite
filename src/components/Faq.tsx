@@ -40,18 +40,18 @@ function Answer({ item }: { item: FaqItem }) {
         <div className="mt-4 rounded-xl bg-ink-950/60 border border-ink-700/60 p-4">
           <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-500 mb-3">
             <ListChecks className="w-4 h-4" />
-            Change these images
+            {item.stepsTitle}
           </div>
-          <ul className="grid grid-cols-2 gap-2">
+          <ol className="space-y-2 list-decimal pl-5 text-slate-500">
             {item.steps.map((s) => (
               <li
                 key={s}
-                className="rounded-lg bg-ink-800 border border-ink-700/50 px-3 py-2 text-xs font-medium text-slate-300"
+                className="pl-1 text-sm leading-relaxed text-slate-300"
               >
                 {s}
               </li>
             ))}
-          </ul>
+          </ol>
         </div>
       )}
     </div>
